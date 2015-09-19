@@ -1,5 +1,7 @@
 Welcome to the refugees-welcome-croatia-web wiki!
 
+Developer Hack Night will take place on Monday, 21st September, at 18.00 hrs (CEST time), or translated it's 5 PM London time, at FER University or via Internet (visit this AnyMeeting URL at the time of Hack Night), [info link](http://codeforcroatia.org/blog/open_zagreb_hack_night).
+
 ## Usefull resources
 
 **Portal za mediteransku krizu / Data portal for mediterranean crisis**
