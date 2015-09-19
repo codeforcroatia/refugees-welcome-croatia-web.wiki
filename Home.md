@@ -1,6 +1,8 @@
 Welcome to the refugees-welcome-croatia-web wiki!
 
-Developer Hack Night will take place on Monday, 21st September, at 18.00 hrs (CEST time), or translated it's 5 PM London time, at FER University or via Internet (visit this AnyMeeting URL at the time of Hack Night), [info link](http://codeforcroatia.org/blog/open_zagreb_hack_night).
+## Open Zagreb Hack Night
+
+Developer Hack Night will take place on Monday, 21st September, at 18.00 hrs (CEST time), or translated it's 5 PM London time, at FER University or via Internet (visit this [AnyMeeting URL](https://www.anymeeting.com/640-688-708) at the time of Hack Night), [info link](http://codeforcroatia.org/blog/open_zagreb_hack_night).
 
 ## Usefull resources
 
@@ -29,4 +31,3 @@ TODO:
 - display that data on web (A) Wordpress site at welcome.cms.hr and/or (C) Ushahidi Crowdsource Map site, as a switchable layer on a map at maps.welcome.cms.hr (repo is https://github.com/codeforcroatia/ushahidi-platform-client for tickets, issues, etc)
 
 ...more info to come...
-
